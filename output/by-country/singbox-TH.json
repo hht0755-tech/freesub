@@ -4,14 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "a625d148-e988-4008-b957-e9051a6371d2",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
       "transport": {
-        "type": "ws"
+        "type": "ws",
+        "path": "/zaya",
+        "headers": {
+          "Host": "d18hybc8il36ui.cloudfront.net"
+        }
       }
     },
     {
@@ -19,14 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
