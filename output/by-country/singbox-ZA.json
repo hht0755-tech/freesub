@@ -28,24 +28,16 @@
       "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 04 - xiaohe",
-      "server": "129.232.175.90",
-      "server_port": 8443,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "217.217.207.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "adfstat.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {

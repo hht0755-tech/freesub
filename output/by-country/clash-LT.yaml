@@ -18,12 +18,12 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
-  server: 195.238.126.84
-  port: 9039
+  server: 195.238.126.20
+  port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
+  password: Lp27rqyJq72bZsqX
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   server: 87.86.208.15
   port: 11371
@@ -36,31 +36,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  server: 195.238.126.20
-  port: 9002
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
-  server: 195.238.126.20
-  port: 9012
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
-  server: lt.google-service765.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7eea7347-c6dc-41e0-bf10-8dd0f750984e
-  flow: xtls-rprx-vision
-  tls: true
-  servername: lt.google-service765.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
   server: 45.15.179.54
   port: 443
   udp: true
@@ -81,9 +56,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -93,8 +65,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
 rules:
 - MATCH,PROXIES
