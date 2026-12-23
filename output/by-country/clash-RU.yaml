@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: HQW9+LRPACRMivwHJBH1voKp59L5IyIHjY7tKvupBYQ=
+  password: 55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 84.75.64.108
   port: 443
