@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇦🇺 澳大利亚 (Australia) 01 - xiaohe",
-      "server": "104.21.83.94",
+      "server": "bestcf.030101.xyz",
       "server_port": 443,
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
@@ -32,7 +32,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 02 - xiaohe",
-      "server": "158.173.18.9",
+      "server": "158.173.18.209",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -40,7 +40,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - xiaohe",
-      "server": "158.173.18.209",
+      "server": "158.173.18.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
